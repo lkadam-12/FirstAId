@@ -1,13 +1,5 @@
 FIRSTAId — FINAL HACKATHON BUILD
 
-SETUP
-1. Copy key.env.example to key.env.
-2. Put your Gemini API key into key.env. Never paste the key into chat or browser code.
-3. In PowerShell, inside this folder:
-   npm.cmd install
-   npm.cmd start
-4. Open http://localhost:3000
-
 WHAT THIS DEMONSTRATES
 - Real Gemini image-based triage when the API is available.
 - Patient portal with medical context and resource requirements.
