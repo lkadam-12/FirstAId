@@ -1,0 +1,24 @@
+FirstAId final verification notes
+
+Automated checks completed on 2026-09-27:
+- server.cjs: Node syntax check passed.
+- src/App.tsx: TypeScript/TSX transpilation check passed.
+- src/main.tsx: TypeScript/TSX transpilation check passed.
+- vite.config.ts: TypeScript transpilation check passed.
+- React view smoke-rendered with mocked browser/React runtime: home, patient, doctor, trauma all rendered without runtime exceptions.
+- Backend route smoke tests passed for status, dashboard, patient vitals, hospitals, trauma cases, appointments, coordination, route fallback, dispatch success/failure, and missing wound image.
+- Configured integration smoke tests passed for Gemini analysis and Mapbox route handling using test doubles.
+
+Important:
+- A full Vite production build could not be executed in the verification environment because npm dependency installation timed out. Run npm install and npm run build on the submission machine before starting server.cjs.
+- Hospital data remains simulated.
+- Patient wearable telemetry remains simulated.
+- Browser GPS is live device GPS when permission is granted; it is not a real ambulance fleet telemetry feed unless the app is running on the ambulance device.
+- Gemini/FHIR/Mapbox require the corresponding credentials/configuration in key.env.
+
+ETA / GPS PATCH (2026-09-27)
+- Fixed emergency ETA presentation: seconds are now displayed as human-readable h/m/s instead of mm:ss for multi-hour values.
+- Added a routing safety guard for synthetic trauma locations: if real browser GPS is more than 25 km from a synthetic case, the app uses a simulated local emergency ETA rather than showing an implausible multi-hour ambulance journey.
+- Added a second safety guard for implausibly long Mapbox traffic responses (>45 minutes), falling back to a 15-minute simulated local route.
+- The ETA subtitle now reports the actual route source (Mapbox traffic route, simulated local route, or simulated nearby emergency route) instead of falsely labeling every route as Mapbox when a fallback is used.
+- Live browser GPS remains visible and functional in the Ambulance GPS panel.

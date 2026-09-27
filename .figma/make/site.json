@@ -1,0 +1,10 @@
+{
+  "description": "Delivers a streamlined medical portal offering tailored interfaces for patients, doctors, and trauma care with clear navigation and emergency-focused design.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

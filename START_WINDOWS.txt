@@ -1,0 +1,9 @@
+PowerShell quick start:
+
+cd "C:\path\to\FirstAId_final"
+Copy-Item key.env.example key.env
+# Edit key.env and replace the placeholder with your Gemini key.
+npm.cmd install
+npm.cmd start
+
+Open http://localhost:3000

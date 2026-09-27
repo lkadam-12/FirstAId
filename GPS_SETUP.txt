@@ -1,0 +1,11 @@
+FIRSTAId LIVE GPS
+
+The Trauma page requests browser/device location using the Geolocation API.
+
+1. Start the app with `npm run build` then `node server.cjs`.
+2. Open http://localhost:3000/trauma.
+3. Allow the browser to use Location when prompted.
+4. The Trauma ETA uses the live GPS position as the route origin when MAPBOX_ACCESS_TOKEN is configured.
+5. Without Mapbox, GPS is still read locally, but ETA remains simulated.
+
+Important: browser GPS is the location of the device running the Trauma dashboard. It is not an ambulance fleet feed. A real ambulance integration requires the ambulance device/operator to send its telemetry.
