@@ -3,7 +3,7 @@ FIRSTAId — FINAL HACKATHON BUILD
 WHAT THIS DEMONSTRATES
 - Real Gemini image-based triage when the API is available.
 - Patient portal with medical context and resource requirements.
-- Doctor command center.
+- Doctor command centre.
 - Trauma response dashboard.
 - Simulated hospital/bed/resource matching.
 - Simulated missing-resource coordination with distributors.
@@ -12,5 +12,5 @@ WHAT THIS DEMONSTRATES
 
 IMPORTANT
 Hospital, bed, resource, distributor, patient and ambulance data in this prototype are simulated.
-AI output is triage/decision support, not a diagnosis or autonomous prescription.
-As of now, the model does not use real hospital, blood bank or ambulance data.
+AI output is triage/decision support and not a final diagnosis
+As of now, the model does not use real hospital, blood bank or ambulance data. The database used in the application is derived from MongoDB.
